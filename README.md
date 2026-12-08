@@ -2,6 +2,11 @@
 
 Android app for a free, ad-free (as built) short-video and short-drama catalog. Kotlin + Jetpack Compose + Media3 ExoPlayer + Room.
 
+## Release
+
+- v0.1.0 preview: https://github.com/eq67137/drama-flow-android/releases/tag/v0.1.0
+- APK SHA-256: `1c8ed8871460c05ec3f11b52d0d8f5f0687fb79b5f66100e1ee5e0b5f49092c4`
+
 ## Current build
 
 - `app-release-signed.apk` — release-signed, minSdk 24, targetSdk 34

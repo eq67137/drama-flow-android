@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "updated": "2026-12-09",
+  "items": [
+    {
+      "id": "bbb-10s",
+      "title": "Big Buck Bunny - 10s excerpt",
+      "description": "Openly licensed Blender open movie. Seed title used to verify playback and the catalog pipeline.",
+      "type": "FILM",
+      "genre": "Animation",
+      "language": "en",
+      "aiGenerated": false,
+      "source": "Blender Foundation / Internet Archive",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "verification": "CREATIVE_COMMONS_VERIFIED",
+      "durationSec": 10,
+      "thumbnail": "",
+      "streams": [
+        {
+          "url": "https://archive.org/download/big-buck-bunny-720-10s-30-mb/Big_Buck_Bunny_360_10s_1MB.mp4",
+          "quality": "360p",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "sintel-extract",
+      "title": "Sintel - web extract",
+      "description": "Openly licensed Blender open movie extract. Seed title used to verify playback and the catalog pipeline.",
+      "type": "FILM",
+      "genre": "Animation",
+      "language": "en",
+      "aiGenerated": false,
+      "source": "Blender Foundation / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "verification": "CREATIVE_COMMONS_VERIFIED",
+      "durationSec": 60,
+      "thumbnail": "",
+      "streams": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Sintel_webm_extract.webm",
+          "quality": "360p",
+          "format": "webm"
+        }
+      ]
+    }
+  ]
+}
